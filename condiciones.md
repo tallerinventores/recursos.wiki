@@ -19,18 +19,19 @@ Para participar en el Taller de inventores, es necesaria la aceptación de las s
 10. El monitor tiene la responsabilidad de la organización de la clase. Siempre se debe respetar su decisión.  
 11. Con el fin de optimizar el aprendizaje, es imprescindible atender sólo a lo que se esté tratando en la actividad.  
 12. Se debe cooperar con los compañeros en trabajos grupales, puesto que la actitud de uno repercute en los demás.  
+13. Si se detecta algún material o herramienta en mal estado, debe ponerlo en conocimiento del monitor responsable.  
 
 **Compromiso personal**  
-13. Al igual que en otras áreas del centro, no está permitido comer, beber o mascar durante la actividad.  
-14. Cuando se requiera material por parte del participante, éste deberá traerlo.  
-15. Cada participante trabajará con autonomía, conciencia y responsabilidad, del mismo modo que será responsable del material privado que pueda portar.  
-16. Cualquier objeto o dispositivo que pueda distraer al propio participante o a sus compañeros o monitor, no estará permitido.  
+14. Al igual que en otras áreas del centro, no está permitido comer, beber o mascar durante la actividad. Tampoco estará permitido fumar o consumir alcohol en ningún área del Centro, ni acudir a clase bajo los efectos de sustancias estupefacientes o psicotrópicas.    
+15. Cuando se requiera material por parte del participante, éste deberá traerlo.  
+16. Cada participante trabajará con autonomía, conciencia y responsabilidad, del mismo modo que será responsable del material privado que pueda portar.  
+17. Cualquier objeto o dispositivo que pueda distraer al propio participante o a sus compañeros o monitor, no estará permitido.  
 
 **Convivencia**  
-17. Todos los participantes deberán mantener una actitud de respeto y tolerancia ante sus compañeros, monitores y al resto de personal vinculado al Taller de Inventores y/o al Centro donde se imparte. Se le otorga al monitor la autoridad para poder sancionar al participante ante conductas no apropiadas.  
-18. Durante la duración de la actividad no estará permitido salir del aula o del Centro sin autorización expresa. Del mismo modo no podrá presentarse personal no adscrito sin invitación.  
-19. Hasta la llegada del monitor, se deberá esperar fuera del aula en silencio para no molestar al entorno. Igualmente en el aula se permanecerá en silencio o voz baja cuando intervenga el monitor, un compañero o durante tareas individuales.  
-20. Se deberá respetar la propiedad privada, tanto propia como ajena.  
+18. Todos los participantes deberán mantener una actitud de respeto y tolerancia ante sus compañeros, monitores y al resto de personal vinculado al Taller de Inventores y/o al Centro donde se imparte. Se le otorga al monitor la autoridad para poder sancionar al participante ante conductas no apropiadas.  
+19. Durante la duración de la actividad no estará permitido salir del aula o del Centro sin autorización expresa. Del mismo modo no podrá presentarse personal no adscrito sin invitación.  
+20. Hasta la llegada del monitor, se deberá esperar fuera del aula en silencio para no molestar al entorno. Igualmente en el aula se permanecerá en silencio o voz baja cuando intervenga el monitor, un compañero o durante tareas individuales.  
+21. Se deberá respetar la propiedad privada, tanto propia como ajena.  
 
 **Sanciones**  
 Cuando la autoridad crea conveniente sancionar a un participante, podrá tomar a su juicio la sanción más oportuna:  
