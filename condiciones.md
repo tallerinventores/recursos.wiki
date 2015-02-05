@@ -3,7 +3,7 @@
 Para participar en el Taller de inventores, es necesaria la aceptación de las siguientes condiciones y normas:
 
 **Alta y baja de la actividad**  
-1. El alta en la actividad de realizará a través de la cumplimentación de "Autorización de participación en Taller de Inventores" o equivalente proporcionado por el Centro.  
+1. El alta en la actividad se realizará a través de la cumplimentación de "Autorización de participación en Taller de Inventores" o equivalente proporcionado por el Centro. Éste deberá aceptar la solicitud de alta.  
 2. El participante adscrito se compromete a permanecer en la actividad hasta la finalización de la misma en el curso lectivo.  
 3. En el caso excepcional de causar baja, será previa solicitud al monitor de la actividad y cumplimentando el formulario de baja proporcionado por este. En cualquier caso se tendrá que abonar el importe completo de la actividad.  
 4. Es obligatorio la asistencia y puntualidad a la actividad en los horarios marcados por el monitor. En caso de retraso o no asistencia, deberá avisarse con la mayor antelación posible al monitor responsable y justificar las faltas de asistencia según el procedimiento establecido por el Centro.  
@@ -15,7 +15,7 @@ Para participar en el Taller de inventores, es necesaria la aceptación de las s
 8. Si el participante padece alguna patología que requiera atenciones especiales, se deberá informar al monitor con anterioridad.  
 
 **Cooperación en el entorno de trabajo**  
-9. Todos los participantes cooperarán para cuidar y mantener el orden y limpieza de las instalaciones y del material.  
+9. Todos los participantes cooperarán para cuidar y mantener el orden y limpieza de las instalaciones y del material. Se dedicará el final de la clase a dicha tarea.  
 10. El monitor tiene la responsabilidad de la organización de la clase. Siempre se debe respetar su decisión.  
 11. Con el fin de optimizar el aprendizaje, es imprescindible atender sólo a lo que se esté tratando en la actividad.  
 12. Se debe cooperar con los compañeros en trabajos grupales, puesto que la actitud de uno repercute en los demás.  
