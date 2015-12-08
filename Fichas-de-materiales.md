@@ -26,9 +26,11 @@
 
 ## Conjunto de placa de pruebas MB-102 ##
 
-### Proto MB-102 ###
-### Cable ###
-### Alimentador ###
+### Placa de pruebas MB-102 ###
+
+### Cable para placa de pruebas ###
+
+### Módulo de alimentación para placa de pruebas ###
 
 ## Robgednaut Roben ##
 
