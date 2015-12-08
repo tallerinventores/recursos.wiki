@@ -8,7 +8,7 @@
 
 ## Resistencia dependiente de la luz (LDR) ##
 
-## Transistor bipolar (BJT) NPN ##
+## Transistor de unión bipolar (BJT) NPN ##
 
 ## Resistencia ##
 
