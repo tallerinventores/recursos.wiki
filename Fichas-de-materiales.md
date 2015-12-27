@@ -1,6 +1,6 @@
 # Componentes #
 
-## Motorreductor ##
+## Motor con caja reductora ##
 
 ## Servomotor ##
 
@@ -24,9 +24,9 @@
 
 ## Sensor de proximidad por ultrasonidos HC-SR04 ##
 
-## Conjunto de placa de pruebas MB-102 ##
+## Conjunto de placa de prototipado por inserción MB-102 ##
 
-### Placa de pruebas MB-102 ###
+### Placa de prototipado por inserción MB-102 ###
 
 ### Cable para placa de pruebas ###
 
