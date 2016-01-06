@@ -4,9 +4,9 @@
 
 ## Motor con caja reductora ##
 
-## Servomotor ##
+## Micro servomotor ##
 
-## Potenciómetro ##
+## Potenciómetro de eje ##
 
 ## Resistencia dependiente de la luz (LDR) ##
 
@@ -14,7 +14,7 @@
 
 ## Resistencia ##
 
-## Pulsador ##
+## Pulsador táctil ##
 
 ## Avisador piezoeléctrico ##
 
