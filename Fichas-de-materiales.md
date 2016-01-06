@@ -30,9 +30,9 @@
 
 ### Placa de prototipado por inserción MB-102 ###
 
-### Cable para placa de pruebas ###
+### Cable para placa de prototipado por inserción ###
 
-### Módulo de alimentación para placa de pruebas ###
+### Módulo de alimentación para placa MB-102 ###
 
 ## Robgednaut Roben ##
 
